@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Remote Control</string>
+    <string name="server_url">https://remotecontrol-ef6d.onrender.com</string>
+</resources>
